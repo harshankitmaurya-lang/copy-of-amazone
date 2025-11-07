@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: blue;
+        }
+        header {
+            background-color: black;
+            color: blueviolet;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background-color:red;
+            padding: 10px;
+        }
+        .navbar a {
+            color: yellow;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+        /* Hero Section */
+        .hero {
+            background-image: url('https://via.placeholder.com/1500x500');
+            background-size: cover;
+            color: black;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h2 {
+            font-size: 48px;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 24px;
+            margin: 10px 0;
+        }
+        /* Product Categories */
+        .categories {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            background-color:lightblue;
+        }
+        .category {
+            text-align: center;
+            width: 150px;
+        }
+        .category img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .category p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        /* Product Section */
+        .product-section {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        .product {
+            border: 1px solid black;
+            border-radius: 5px;
+            width: 200px;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+            background-color:whitesmoke;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+        .product:hover {
+            transform: scale(1.05);
+        }
+        .product img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .product h3 {
+            font-size: 18px;
+            color: #111;
+        }
+        .product p {
+            font-size: 16px;
+            color: red;
+        }
+        .product button {
+            background-color: #f0c14b;
+            border: 1px solid black;
+            color: #111;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .product button:hover {
+            background-color: #e7b52e;
+        }
+        /* Footer */
+        footer {
+            background-color: #131921;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        footer a {
+            color: azure;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer a:hover {
+            color: purple;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                align-items: center;
+            }
+            .categories {
+                flex-direction: column;
+            }
+            .product-section {
+                flex-direction: column,row;
+                align-items: center;
+            }
+            .product {
+                width: 90%;
+                margin-bottom: 20px;
+            }
+        }
+  </style>
+</head>
+<body>
+  <header>
+    <marqee direction="scroll">Welcome to my Website</marqee>
+        <h1>Welcome to Amazon</h1>
+    </header>
+
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Today's Deals</a>
+        <a href="#">Customer Service</a>
+        <a href="#">Sign In</a>
+    </div>
+    
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h2>Discover Amazing Deals on Amazon</h2>
+        <p>Everything you need, at the best prices</p>
+    </div>
+
+    <!-- Product Categories -->
+    <div class="categories">
+        <div class="category">
+            <img src="https://thumbs.dreamstime.com/b/many-used-modern-electronic-gadgets-use-white-floor-reuse-recycle-concept-top-view-153892434.jpg" alt="Electronics">
+            <p>Electronics</p>
+        </div>
+        <div class="category">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtzlG-uD4yLns9bINmlkK8zwj9aEED7wwYBCi7HHuwplsj7RfRSpcr6JbX28vz-BdToJs&usqp=CAU" alt="Fashion">
+            <p>Fashion</p>
+        </div>
+        <div class="category">
+            <img src="https://png.pngtree.com/background/20240624/original/pngtree-books-library-bookstore-page-photo-picture-image_9466726.jpg" alt="Books">
+            <p>Books</p>
+        </div>
+    </div>
+
+    <!-- Product Section -->
+    <div class="product-section">
+        <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQb1Bh0r_lhBgqmgWJBUu9ssndfO8h5wewmA&s" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>$20.00</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://freepngimg.com/thumb/categories/2299.png" alt="Product 2">
+            <h3>Product 2</h3>
+            <p>$35.00</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmhT5xjerem2EN7v9H9puJmDPOi1JFtLCyUA&s" alt="Product 3">
+            <h3>Product 3</h3>
+            <p>$45.00</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZFjBRx3aI2pO98PFEicYf8bC6Se6BssNt9w&s" alt="product 4">
+          <h4>product 4</h4>
+          <p>$46.00</p>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://e7.pngegg.com/pngimages/334/569/png-clipart-water-bottles-plastic-bottle-glass-bottle-glass-glass-photography-thumbnail.png" alt="product 5">
+          <h5>product 5</h5>
+          <p>$55.00</p>
+          <button>Add to Cart </button>
+        </div>
+        <div class="product">
+          <img src="https://e7.pngegg.com/pngimages/1012/203/png-clipart-plastic-bottle-water-liquid-water-plastic-bottle-bottle-thumbnail.png" alt="product 6">
+          <h6>product 6</h6>
+          <p>$22.00</p>
+          <button>Add to cart</button>
+        </div>
+        <div class="product">
+          <img src="https://freepngimg.com/thumb/smartphone/6-2-smartphone-png-pic-thumb.png"  alt="pruduct 7">
+          <h7>pruduct 7</h7>
+          <p>$33.00</p>
+          <button>Add to Card</button>
+        </div>
+        <div class="product">
+          <img src="https://e7.pngegg.com/pngimages/838/31/png-clipart-iphone-x-apple-iphone-8-plus-apple-iphone-7-plus-mobile-phone-accessories-iphone-5s-apple-gadget-mobile-phone-case.png" alt="pruduct 8">
+          <h8>Mobile Covers</h8>
+          <p>123</p>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://icon2.cleanpng.com/lnd/20240426/tya/aa6ofwchz.webp" alt="pruduct 9">
+          <h9>Studey Table</h9>
+          <p>350</p>
+          <button>Add to cart</button>
+        </div>
+        <div class="product">
+          <img src="https://purepng.com/public/uploads/thumbnail//purepng.com-closetclosetalmirahsnuggerycabinet-1701527922855qehnu.png" alt="pruduct 10">
+          <h10>Small Almira</h10>
+          <p>750</p>
+          <button>Add to cart</button>
+        </div>
+        <div class="product">
+          <img src="https://i.pinimg.com/564x/e0/73/bc/e073bc85e58afb35b1d058ba70e3776d.jpg" alt="prudoct 12">
+          <h11>Shoes</h11>
+          <p>550</p>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://static.vecteezy.com/system/resources/thumbnails/059/655/676/small/rgb-gaming-mouse-black-white-on-transparent-background-png.png" alt="pruduct 12">
+          <h12>Mouse</h12>
+          <p>250</p>
+          <button>Add to Cart</button> 
+        </div>
+        <div class="prudoct">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvIPgIdYyGQG-6jArFFozkklTo9vzroCAtPw&s" alt="prudoct">
+        </div>
+        <div class="prudoct">
+          <img src="https://png.pngtree.com/png-vector/20240822/ourmid/pngtree-stack-of-folded-striped-dress-shirts-isolated-on-black-background-png-image_13591037.png" alt="prudoct" weith="300" height="200">
+        </div>
+        <div class="prudoct">
+          <img src="https://png.pngtree.com/png-vector/20250608/ourmid/pngtree-stacked-folded-blue-jeans-png-image_16476863.png" alt="prudoct" weith="300" height="200">
+        </div>
+        <div class="pruduct">
+            <img src="https://img.freepik.com/free-photo/green-bright-border-beach-blue_1203-6072.jpg?semt=ais_hybrid&w=740&q=80" alt="prudoct" weith="300" height="200">
+        </div>
+        <div class="product">
+            <img src="https://images.tractorjunction.com/REO_80_12_2ae6f27788.webp?format=webp&quality=40" alt="prudoct" weith="300" height="200">
+        </div>
+        <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ5pFrVF9k8-HkUmnheiSKQ5xcu_Sei9hwXQ&s" alt="prudoct" weith="300" height="200">  
+        </div>
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnWX8NI_I6ZXFPCf2D5gTyUbAjr1cdo6GXRA&s" alt="prudoct" weith="300" height="200">
+        </div>
+        <div class="prudoct">
+             <img src="https://t3.ftcdn.net/jpg/00/66/03/16/360_F_66031611_DQofY7Yx30nx4PbktQOznZKElTEASldW.jpg" alt="prudoct" weith="300" height="200">
+        </div>
+      </div>
+      <form Style="text-align: center;">
+        <h1>AMAZON REGISTRATION FROM</h1>
+
+        <input type="text" id="fname" name="fname">
+        <h2><lable for="fname">Enter your name </lable></h2>
+
+        <input type="text" name="email" id="email">
+        <h2><lable for="email">Enter your email</lable></h2>
+
+        <input type="number" name="phone" id="phone">
+        <h2><lable for="phone">Enter your phone number</lable></h2>
+
+        <h2>Choose your Gender</h2>
+
+        <input type="radio" name="female" id="gender" value="Femail">
+        <h7><lebale for="female">female</lebale></h7>
+
+        <input type="radio" name="Male" id="gender" value="Male">
+        <h8><lable for="male"> Male </lable></h8><br>
+       <br>
+       <br>
+       <h2>Starting Salary</h2>
+    <ul>
+        <button>10000+ Starting Salary</button>
+        <button>20000+ lovest Salary</button>
+        <button>35000+ Highest Salary</button>
+        <button>50000+ Highest to Highest Salary</button>
+        <button>70000++ Your Performance</button>
+    </ul>   
+
+    <input type="number" name="DOB" id="DOB">
+    <h10><lable for="DOB">Enter your DOB </lable></h10><br>
+    <br>
+    <input type="number" name="Addres" id="Addres">
+    <h11><label for="Addres">Enter your Address</label></h11><br>
+    <br>
+    <input type="number" name="password" id="password">
+    <h12><lable for="password">Enter your password </lable></h12><br>
+    <br>
+    <input type="number" name="confirm password" id="confirm password">
+    <h13><lable for="confirm password">Enter your confirm password</lable></h13><br>
+    <br>
+    <input type="submit" value="submit">
+      </form>
+      <a href="https://en.wikipedia.org/wiki/Amazon_(company)" style="background-color: chartreuse;" text-align="bold">Read more About the Amazon company</a>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Amazon.com, Inc. All rights reserved.</p>
+        <a href="#">Terms</a> | <a href="#">Privacy Policy</a> | <a href="#">Contact</a>
+    </footer>
+</body>
+</html>
